@@ -292,10 +292,10 @@ Version: 3.5.0
 Architecture: amd64
 Maintainer: lazypanda07 semengricenko@gmail.com
 Filename: ./web-framework_3.5.0-25_amd64.deb
-Size: 23347250
-MD5sum: e633ae9673a5c3278c880dff66dce55b
-SHA1: d86d9c509a423769e6c5e3b58e280ee8b1c4be44
-SHA256: 4e81221b447f8644e8b683d13a2c71acff2657c97cfd1d8d8c034be4532396ee
+Size: 23346814
+MD5sum: cd989ed976364af3ac424c42b9ee923e
+SHA1: 4f5bd67565cacb3d0be33a29f1cc99dd88079318
+SHA256: 1ceaa9edac40a44b125af5b6c5166e678309b079b12292d21c90f9a3d863ced1
 Homepage: https://github.com/LazyPanda07/WebFramework
 Description: Web framework in C++ with C, C++, C#, Python, Flutter APIs
 
@@ -617,10 +617,10 @@ Architecture: amd64
 Maintainer: lazypanda07 semengricenko@gmail.com
 Depends: build-essential | clang, uuid-dev
 Filename: ./web-framework-dev_3.5.0-25_amd64.deb
-Size: 23461460
-MD5sum: 7c84b1986c8ee0531feca8ef6c296126
-SHA1: e874e837e2bc99f5406d93ef86756c2a20c0326a
-SHA256: c5c1a99edfd780e26c1ee2218884670449ab42da241447bdbec64f15418738f7
+Size: 23461524
+MD5sum: 6a57fd2e8ddec52f0f96573effb059fa
+SHA1: 201531cedb76b4fca51b3fdea404019aeb04ec1f
+SHA256: 4138e7298d3f66744018955a4a2ac304949828a926c2e3eae0cae94e10781c33
 Homepage: https://github.com/LazyPanda07/WebFramework
 Description: Web framework in C++ with C, C++, C#, Python, Flutter APIs
 
